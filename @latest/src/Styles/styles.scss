@@ -1,0 +1,268 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}
+.headers{
+display: flex;
+ justify-content: space-between;
+  background-color: #F5F7FA;
+  align-items: center;
+  width: 100%;
+  margin: none;
+}
+.conteiner{
+  display: flex;
+  gap: 50px;
+}
+a{
+  text-decoration: none;
+  color:#18191F;
+}
+a:hover{
+  color: #4CAF4F;
+}
+.btn{
+  width: 182px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.login{
+  background-color: #F5F7FA;
+  color:#4CAF4F;
+  border:none;
+  border-radius: 5px;
+}
+.login:hover{
+  background-color: #4CAF4F;
+  color:#F5F7FA;
+}
+.Sign{
+  background-color: #4CAF4F;
+  color:#F5F7FA;
+  border:none;
+  border-radius: 5px;
+}
+.Sign:hover{
+  background-color: #F5F7FA;
+  color:#4CAF4F;
+}
+.img{
+  height: 24px;
+}
+.main2{
+  background-color:#F5F7FA ;
+  display:flex;
+ 
+}
+.main1{
+  width: 657px;
+  height: 276px;
+  margin-top: 91px;
+  margin-left: 144px;
+}
+.img1{
+  margin-top: 61px;
+  margin-right: 144px;
+}
+.text{
+  font-size: 64px;
+  margin: 0px;
+}
+span{
+  color:#4CAF4F
+}
+.pop{
+  margin: 0px;
+  font-size:16px;
+  color: #717171;
+}
+.btn1{
+  margin-top: 36px;
+  background-color: #4CAF4F;
+  color: #ffffff;
+  width: 128px;
+  height: 52px;
+  border: none;
+}
+.btn1:hover{
+  background-color: #ffffff;
+  color: #4CAF4F;
+}
+.text2{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 40px;
+}
+.text3{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+ margin-left: 165px;
+ width: 1110px;
+ height: 76px;
+}
+.Clients{
+  margin: 0px;
+  font-size:36px;
+  color: #18191F;
+}
+.pop2{
+  margin: 0px;
+  font-size: 16px;
+  color:#717171;
+}
+.card-img{
+  width: 368px;
+  height: 286px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.card1{
+  width: 368px;
+  height: 366px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+}
+.card2{
+  position: absolute;
+  bottom: 0px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 20px 12px;
+  background: #fff;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+  height: 176px;
+  width: 317px;
+}
+.news-card__link{
+  font-size: 20px;
+  font-weight: 600;
+  font-family: Arial, Helvetica, sans-serif;
+  gap:8px;
+  color: #4CAF4F;
+}
+h3{
+  color:#717171;
+  font-size:20px;
+  font-style: Semi Bold;
+  line-height: 28px;
+  font-family:Arial, Helvetica, sans-serif;
+}
+.card{
+  display: flex;
+  margin-left: 144px;
+  gap:44px;
+  margin-top: 44px;
+}
+.fav1{
+display: flex;
+justify-content: center;
+ align-items: center;
+ flex-direction: column;
+ gap:8px;
+}
+.text4{
+  color: #4D4D4D;
+  margin: 0px;
+  font-size: 36px;
+  line-height: 44px;
+  font-style: Semi Bold;
+  font-weight: 600;
+}
+.pop3{
+  font-size: 16px;
+  margin: 0px;
+  font-style: Regular;
+  font-weight: 400;
+  line-height: 24px;
+}
+.fav2{
+  margin-top: 100px;
+}
+.footer-link1{
+  margin-top: 64px;
+  height: 328px;
+}
+.footer-next{
+  height: 300px;
+}
+.footer-nav{
+  display: flex;
+  background-color: #263238;
+  justify-content: center;
+  gap:225px;
+}
+#text{
+  font-size: 14px;
+  color:#ffffff;
+  font-weight: 400;
+  line-height: 20px;
+  font-style: Regular;
+  margin-top: 40px;
+}
+.footer-logo{
+  margin-top: 40px;
+  gap: 16px;
+  display: flex;
+  
+}
+.footer-link2{
+  display: flex;
+  margin-top: 54px;
+  gap:40px
+}
+.footer-a{
+  display: flex;
+  flex-direction: column;
+  gap:20px;
+}
+#footer{
+  color: #ffffff;
+}
+input{
+  height: 40px;
+  width: 255px;
+  background-color: #4D4D4D;
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+}
+#footer-name{
+  color: #FFFFFF;
+}
+input::placeholder{
+  color: #ffffff;
+}
+.footer-h{
+font-size: 64px;
+}
+.footer-next{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.footer-btn{
+  background-color: #4CAF4F;
+  color: #ffffff;
+  width: 178px;
+  height: 52px;
+  border: none;
+  border-radius: 8px;
+}
+.footer-btn:hover{
+  background-color: #FFFFFF;
+  color: #4CAF4F;
+}
+#span{
+  color: #FFFFFF;
+}
+#span:hover{
+  color: #4CAF4F;
+}
